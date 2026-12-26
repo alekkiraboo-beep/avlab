@@ -1,0 +1,25 @@
+@font-face{font-family:"Inter Web";src:url(../fonts/inter-variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Inter Web",Inter,system-ui,sans-serif;font-weight:500;letter-spacing:-.02em;background:#0c0a1f;color:#0c0a1f;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+.pg-bar{display:flex;justify-content:space-between;align-items:center;max-width:1104px;width:100%;margin:0 auto;padding:24px}
+.pg-logo img{display:block;height:40px;width:auto}
+.pg-main{flex:1;display:grid;place-items:center;padding:24px}
+.pg-card{background:#fff;border-radius:48px;padding:56px;max-width:760px;width:100%}
+.pg-center{text-align:center}
+.pg-card h1{font-size:clamp(32px,5vw,52px);line-height:1;letter-spacing:-.04em;font-weight:500;margin:20px 0 16px}
+.pg-card p{font-size:16px;line-height:1.45;color:rgba(12,10,31,.65);letter-spacing:-.01em;margin-bottom:28px}
+.pg-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(12,10,31,.12);border-radius:64px;padding:6px 14px;font-size:13px}
+.pg-pill b{width:8px;height:8px;border-radius:50%;background:#caff01;box-shadow:0 0 0 3px rgba(202,255,1,.35)}
+.pg-btn{display:inline-flex;align-items:center;gap:14px;height:56px;padding:6px 6px 6px 24px;border-radius:64px;background:#caff01;font-size:15px;text-decoration:none;box-shadow:0 0 24px rgba(202,255,1,.5);transition:.3s}
+.pg-btn i{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal}
+.pg-btn:hover{background:#0c0a1f;color:#fff}
+.pg-btn--white{background:#fff;box-shadow:none;height:44px;font-size:13px;padding:4px 4px 4px 18px}.pg-btn--white i{width:36px;height:36px;background:#caff01;color:#0c0a1f}
+.pg-bars{margin:0 0 32px}
+.pg-bar-row{display:grid;grid-template-columns:110px 1fr 48px;gap:14px;align-items:center;font-size:14px;margin-bottom:12px;color:rgba(12,10,31,.6)}
+.pg-bar-row i{height:10px;border-radius:10px;background:#eaedf1;overflow:hidden}.pg-bar-row em{display:block;height:100%;background:#c9ced6;border-radius:10px}
+.pg-bar-row.is-top{color:#0c0a1f}.pg-bar-row.is-top em{background:#caff01}
+.pg-doc h2{font-size:22px;font-weight:500;letter-spacing:-.03em;margin:28px 0 10px}.pg-doc p{margin-bottom:0}
+.pg-note{background:#f4ffd0;border-radius:16px;padding:12px 16px;color:#0c0a1f!important}
+.pg-foot{color:rgba(255,255,255,.5);font-size:13px;text-align:center;padding:32px 24px}
+@media(max-width:600px){.pg-card{padding:32px 24px;border-radius:32px}.pg-btn--white{display:none}}

@@ -1,0 +1,7 @@
+/* Режим разработки: стили на самой странице */
+av-e{cursor:text}[data-ei],[data-er],av-e[data-p]{cursor:pointer}
+.av-editing{outline:2px solid #2f6bff!important;outline-offset:4px;border-radius:4px;white-space:pre-wrap;user-select:text!important;-webkit-user-select:text!important;min-width:1ch;cursor:text;display:inline-block;max-width:100%}
+.av-editing.av-rich,.av-editing[data-er]{white-space:normal;display:block}
+.slider,.slider *{cursor:auto}.hero__woman,.hero__bg,.media,.media__img,.mat-card__img{pointer-events:auto!important}
+.hero__inner{pointer-events:none}.hero-card{pointer-events:auto}.mentor__card,.story-photos,.story-results{user-select:auto!important}
+.tip-pop{display:none!important}body{padding-bottom:84px}.hero__card{animation:none!important;translate:none!important}.cookie{display:none!important}
